@@ -22,7 +22,7 @@ export const PROFILE_DATA = {
   bio: "Integrating large-scale text analysis with behavioral experiments and longitudinal studies, my recent work examines what happens when people use AI to develop and express their ideas. While AI can make individual work feel and appear more creative, it often pulls people’s thinking toward similar ideas—making it harder to distinguish colorful wording from genuine originality. By uncovering these hidden trade-offs, I aim to understand how we can use AI to expand, rather than narrow, both individual and collective creative potential.",
   rotatingQuote: "",
   contactAddress: "Department of Psychology, Georgetown University, Washington, D.C.",
-  cvUrl: "/kibum_moon_cv.pdf?v=1184e1697c0e",
+  cvUrl: "/kibum_moon_cv.pdf?v=ab1d3775a194",
   lastUpdated: "Dec 2, 2026",
 };
 
@@ -468,7 +468,7 @@ export const PUBLICATIONS_DATA: Publication[] = [
     authors: ["Moon, K.", "Kushlev, K.", "Bank, A.", "Lira, B.", "Viskontas, I.", "Kaufman, J. C.", "Johnson, D. R.", "Duckworth, A. L.", "Green, A. E."],
     venue: "Under review at Nature Communications",
     year: 2026,
-    link: "https://osf.io/preprints/psyarxiv/jsz58",
+    link: "https://www.psyarxiv.org/jsz58",
     abstract: "",
     tags: ["AI", "Creativity", "Higher Ed"],
     image: "/covers/semantic_disjunction_word_sentence_document.png",
@@ -539,7 +539,7 @@ export const MANUSCRIPTS_DATA: Manuscript[] = [
         authors: ["Moon, K.", "Kushlev, K.", "Bank, A.", "Lira, B.", "Viskontas, I.", "Kaufman, J. C.", "Johnson, D. R.", "Duckworth, A. L.", "Green, A. E."],
         title: "The Link Between Diverse Words and Original Ideas Is Weakening in the AI-Era College Admissions.",
         status: "under review",
-        link: "https://osf.io/preprints/psyarxiv/jsz58"
+        link: "https://www.psyarxiv.org/jsz58"
     },
     {
         authors: ["Wu, J.", "Brooks, C.", "Zhang, R.", "Yuan, J.", "Amormino, P.", "Moon, K.", "Green, A. E.", "Chentsova-Dutton, Y."],
