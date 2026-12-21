@@ -52,7 +52,7 @@ const publicationRecencyRank = new Map<string, number>([
   ['A Validation Study of Mental Health Two-Factor Model: In a Sexual Minority Population', 20],
   ['The Effects of Ego Depletion and Psychological Burden on Fatigue in Everyday Life: Focusing on Narcissism', 10],
 ]);
-const isPreprint = (publication: Publication) => /under review|under revision|submitted|preprint/i.test(publication.venue);
+const isPreprint = (publication: Publication) => /under review|under revision|invited revision|submitted|preprint/i.test(publication.venue);
 
 const sortPublications = (left: Publication, right: Publication) => {
   if (right.year !== left.year) return right.year - left.year;

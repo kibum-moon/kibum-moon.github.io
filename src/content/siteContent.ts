@@ -466,7 +466,7 @@ export const PUBLICATIONS_DATA: Publication[] = [
   {
     title: "The Link Between Diverse Words and Original Ideas Is Weakening in the AI-Era College Admissions",
     authors: ["Moon, K.", "Kushlev, K.", "Bank, A.", "Lira, B.", "Viskontas, I.", "Kaufman, J. C.", "Johnson, D. R.", "Duckworth, A. L.", "Green, A. E."],
-    venue: "Under review at Nature Communications",
+    venue: "Invited revision at Nature Communications",
     year: 2026,
     link: "https://www.psyarxiv.org/jsz58",
     abstract: "",
@@ -538,7 +538,7 @@ export const MANUSCRIPTS_DATA: Manuscript[] = [
     {
         authors: ["Moon, K.", "Kushlev, K.", "Bank, A.", "Lira, B.", "Viskontas, I.", "Kaufman, J. C.", "Johnson, D. R.", "Duckworth, A. L.", "Green, A. E."],
         title: "The Link Between Diverse Words and Original Ideas Is Weakening in the AI-Era College Admissions.",
-        status: "under review",
+        status: "invited revision at Nature Communications",
         link: "https://www.psyarxiv.org/jsz58"
     },
     {
