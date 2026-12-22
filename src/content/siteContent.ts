@@ -22,8 +22,8 @@ export const PROFILE_DATA = {
   bio: "Integrating large-scale text analysis with behavioral experiments and longitudinal studies, my recent work examines what happens when people use AI to develop and express their ideas. While AI can make individual work feel and appear more creative, it often pulls people’s thinking toward similar ideas—making it harder to distinguish colorful wording from genuine originality. By uncovering these hidden trade-offs, I aim to understand how we can use AI to expand, rather than narrow, both individual and collective creative potential.",
   rotatingQuote: "",
   contactAddress: "Department of Psychology, Georgetown University, Washington, D.C.",
-  cvUrl: "/kibum_moon_cv.pdf?v=cf4c85532b20",
-  lastUpdated: "Dec 21, 2026",
+  cvUrl: "/kibum_moon_cv.pdf?v=b336a32d5565",
+  lastUpdated: "Dec 22, 2026",
 };
 
 export const SOCIAL_LINKS = {
@@ -456,9 +456,9 @@ export const PUBLICATIONS_DATA: Publication[] = [
   {
     title: "A Validation Study of Mental Health Two-Factor Model: In a Sexual Minority Population",
     authors: ["Back, I.", "Moon, K.", "& Ko, Y."],
-    venue: "The Korean Journal of Woman Psychology, 24(4)",
+    venue: "The Korean Journal of Woman Psychology, 24(4), 403-422",
     year: 2019,
-    link: "#", 
+    link: "https://doi.org/10.18205/kpa.2019.24.4.004",
     abstract: "",
     tags: ["Clinical Psychology"],
     image: "/covers/A_Validation_Study_of_Mental_Health_Two_Factor_Model_In_a_Sexual_Minority_Population.png"
