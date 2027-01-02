@@ -636,22 +636,23 @@ export const HONORS_AWARDS_DATA: AwardCategory[] = [
     {
         category: "Graduate",
         items: [
-            { period: "2025", title: "Fellow in NSF-funded Summer Institute for Social and Personality Psychology (SISPP), Northwestern University", details: "Completed two weeks of training in Culture and Social-Personality Processes: Concepts, Methods, and Implications, led by Dr. Heejung Kim and Dr. Dov Cohen." },
+            { period: "2026", title: "AI Fellow, Georgetown University", details: "Selected to integrate AI tools into university teaching and coursework." },
+            { period: "2025", title: "Fellow, NSF-Funded Summer Institute for Social and Personality Psychology (SISPP), Northwestern University", details: "Course: Culture and Social-Personality Processes (Heejung Kim & Dov Cohen)." },
             { period: "2023 - 2025", title: "Georgetown Psychology Conference Travel Grant" },
-            { period: "2022 – present", title: "Ph.D. Fellowship, Georgetown University", details: "Full tuition and stipend" },
-            { period: "2021", title: "Fulbright Scholarship (Offered, Declined)", details: "Principal Candidate for the 2022 Fulbright Graduate Student Program Award" },
-            { period: "2015 – 2017", title: "Korea University Research Assistance Scholarship", details: "Full tuition for 4 semesters" },
+            { period: "2022 – present", title: "Ph.D. Fellowship, Georgetown University" },
+            { period: "2021", title: "Fulbright Scholarship (Principal Candidate; Offered, Declined)" },
+            { period: "2015 – 2017", title: "Korea University Research Assistantship Scholarship" },
         ]
     },
     {
         category: "Undergraduate",
         items: [
-            { period: "2014", title: "(Merit-Based) Korea University Alumni Scholarships", details: "Full tuition -- Selected as 1 of 177 students at Korea University" },
-            { period: "2013 Fall", title: "(Merit-Based) Choonpha Hwangchungha Scholarships", details: "Full tuition -- Selected as 1 of 6 students at Korea University" },
-            { period: "2013 Spring", title: "(Merit-Based) Sung Ryun Scholarships", details: "Full tuition -- Selected as 1 of 65 students nationwide in South Korea" },
-            { period: "2012, 2014", title: "(Merit-Based) Korea University Study Scholarships", details: "$1000 -- Awarded for high academic achievement." },
-            { period: "2009", title: "(Merit-Based) Korea University Honors Scholarships", details: "35% of tuition -- Awarded for students in the top 5% of GPA in the Department." },
-            { period: "2009 – 2014", title: "Korea University Semester High Honors", details: "Awarded for achieving higher GPAs (over 4.0 out 4.5), for 5 semesters" },
+            { period: "2014", title: "Korea University Alumni Scholarship" },
+            { period: "2013 Fall", title: "Choonpha Hwangchungha Scholarship, Korea University" },
+            { period: "2013 Spring", title: "Sung Ryun Scholarship" },
+            { period: "2012, 2014", title: "Korea University Study Scholarship" },
+            { period: "2009", title: "Korea University Honors Scholarship" },
+            { period: "2009 – 2014", title: "Korea University Semester High Honors (5 semesters)" },
         ]
     }
 ];
@@ -727,10 +728,11 @@ export const CV_DATA: CVSection[] = [
     {
         title: "Selected Honors & Awards",
         items: [
-            { period: "2025", title: "Fellow in NSF-funded Summer Institute for Social and Personality Psychology (SISPP), Northwestern University" },
-            { period: "2022 - present", title: "Ph.D. Fellowship, Georgetown University", institution: "Full tuition and stipend" },
-            { period: "2021", title: "Fulbright Scholarship (Offered, Declined)", institution: "Principal Candidate for the 2022 Fulbright Graduate Student Program Award" },
-            { period: "2015 - 2017", title: "Korea University Research Assistance Scholarship" },
+            { period: "2026", title: "AI Fellow, Georgetown University" },
+            { period: "2025", title: "Fellow, NSF-Funded Summer Institute for Social and Personality Psychology (SISPP), Northwestern University" },
+            { period: "2022 - present", title: "Ph.D. Fellowship, Georgetown University" },
+            { period: "2021", title: "Fulbright Scholarship (Principal Candidate; Offered, Declined)" },
+            { period: "2015 - 2017", title: "Korea University Research Assistantship Scholarship" },
         ]
     }
 ];
